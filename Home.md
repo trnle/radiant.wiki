@@ -5,6 +5,9 @@ Welcome to the Radiant wiki!
 ## [MVP Feature List](https://github.com/trnle/radiant/wiki/MVP-Feature-List)
 List of features needed for the minimum viable product, MVP
 
+## [User Stories and Acceptance Criteria](https://github.com/trnle/radiant/wiki/User-Stories)
+List of user stories for each feature and their respective acceptance criteria
+
 ## [Database Schema](https://github.com/trnle/radiant/wiki/Database-Schema)
 Schema of the PostgresQL database
 
