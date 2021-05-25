@@ -10,11 +10,12 @@ Radiant is a skincare routine application where users can add products to their 
 
 ## 2. Hosting on Heroku
 
-## 3. 
+## 3. Products
 
-## 4. 
+## 4. Routine
 
-## 5. 
+## 5. Care Journal
 
+## 6. 
 
-## 6. Stretch Goals
+## 7. Stretch Goals
