@@ -21,9 +21,10 @@ Radiant is a skincare routine application where users can add products to their 
 * When users select products to use in the same routine where ingredients are conflicting/should not be used together, the user will be notified of precautions.
 * Logged in users can check off products they've used in their routines
 
-## 5. Care Journal
+## 5. Care Journal/Calendar
 * Logged in users can journal each day to keep track of their skin condition and progress.
 * Logged in users can rate their skin, take/upload photos, and add any concerns.
+* Logged in users can view their previous entries to see their progress and what their routine was like previously.
 
 ## 6. Search
 * Users can look up product information to learn more about the ingredients and application process.
