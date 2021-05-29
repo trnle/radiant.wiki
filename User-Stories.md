@@ -77,18 +77,18 @@
       - So that I can update and personalize the product settings with new information like when I opened the product, the PAO (Period After Opening), and conflicting concerns.
 
 
-### Care Journal + Calendar
+## Care Journal + Calendar
 ### Viewing Calendar
 - As a logged in user, I want to be able to view a calendar that shows when I made entries.
   - When I am on the `/` page:
     - I can toggle to the journal tab.
       - So that I can see a calendar with my skincare log.
-## Adding Entries
+### Adding Entries
 - As a logged in user, I want to be able to add an entry to my journal for the day selected.
   - When I am on the `/` page:
     - I want to be able to click on an add button that opens a window to an journal form
       - So that I can keep track of my skin process for that given day.
-## Updating Entries
+### Updating Entries
 - As a logged in user, I want to be able to add an entry to my journal for the day selected.
   - When I am on the `/` page:
     - I want to be able to click on an add button that opens a window to an journal form
