@@ -65,17 +65,16 @@
     - I would like to be able to enter product name, choose a layer step (cleansers, essences, exfoliants, serums, moisturizers, etc.), routine schedule, time of use, ingredients, and various other inputs.
       - So that I can specify how the added product is to be used in my routine.
     - I would like the product to be added to my routines when the product is submitted.
-### Deleting Products
-- As a logged in user, I want to be able to delete custom products.
-  - When I am on the `/products` page:
-    - I would like to be able to toggle to the custom products tab and click on a product to delete.
-      - So that the custom product is removed from the products list and routines
 ### Updating Products
 - As a logged in user, I want to be able to update product settings.
   - When I am on the `/products/product_name` page:
     - I would like to be able to click on an edit button that shows an edit form for the product.
       - So that I can update and personalize the product settings with new information like when I opened the product, the PAO (Period After Opening), and conflicting concerns.
-
+### Deleting Products
+- As a logged in user, I want to be able to delete custom products.
+  - When I am on the `/products` page:
+    - I would like to be able to toggle to the custom products tab and click on a product to delete.
+      - So that the custom product is removed from the products list and routines
 
 ## Care Journal + Calendar
 ### Viewing Calendar
@@ -89,7 +88,14 @@
     - I want to be able to click on an add button that opens a window to an journal form
       - So that I can keep track of my skin process for that given day.
 ### Updating Entries
-- As a logged in user, I want to be able to add an entry to my journal for the day selected.
+- As a logged in user, I want to be able to edit a journal entry for the day selected.
   - When I am on the `/` page:
-    - I want to be able to click on an add button that opens a window to an journal form
+    - I want to be able to click on an edit button that opens a window to the specific journal entry form
+      - So that I can edit the entry for that given day.
+### Deleting Entries
+- As a logged in user, I want to be able to delete an entry in my journal.
+  - When I am on the `/` page:
+    - I want to be able to click on a delete button that opens a window to a journal form
       - So that I can keep track of my skin process for that given day.
+
+## Search
