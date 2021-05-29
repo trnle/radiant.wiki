@@ -5,17 +5,17 @@
     - I would like to be able to enter my email, username, preferred password, and confirmed password on a clearly laid out form.
     - I would like the website to log me in upon successful completion of the sign-up form.
       - So that I can seamlessly access the site's functionality
-  - When I enter invalid data on the sign-up form:
+  - When I enter invalid data on the sign up form:
     - I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
-    - So that I can try again without needing to refill forms I entered valid data into.
+      - So that I can try again without needing to refill forms I entered valid data into.
 
 ### Log in
-- As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
+- As a registered and unauthorized user, I want to be able to log in to the website via a login form.
   - When I'm on the `/login` page:
     - I would like to be able to enter my email and password on a clearly laid out form.
-    - I would like the website to log me in upon successful completion of the log-in form.
+    - I would like the website to log me in upon successful completion of the login form.
       - So that I can seamlessly access the site's functionality
-  - When I enter invalid data on the log-in form:
+  - When I enter invalid data on the login form:
     - I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
       - So that I can try again without needing to refill forms I entered valid data into.
 
@@ -30,51 +30,66 @@
   - While on any page of the site:
     - I can log out of my account and be redirected to a login page.
       - So that I can easily log out to keep my information secure.
-<!--- 
+
 ## Routines
-### Viewing Portfolio
-- As a logged in user, I want to be able to view my overall portfolio.
+### Viewing Routines
+- As a logged in user, I want to be able to view my day and night routine.
   - When I am on the `/` page:
-    - I can see a summary of my portfolio holdings.
-      - So that I can see all my positions.
-  - When I hover over the portfolio displayed in line graph format:
-    - I can view the performance of my portfolio at a specific time.
+    - I can see a summary of my day and night routine.
+      - So that I can see all the products I am planned to use.
+### Adding Products to Routines
+- As a logged in user, I want to be able to add products to my routines.
+  - When I am on the `/products/product_name`, `/`, or `/products` page:
+    - I can click on a button to add the product to my routine.
+      - So that the product shows up as a product that can be used in either my day or night routine.
 
 ## Products
-### Viewing Stocks
-- As a logged in user, I want to be able to view stocks.
-  - When I am on the `/stocks/ticker_symbol` page:
-    - I can look at a specific stock.
-      - So that I can view information about the stock and be able to buy, trade, or add the stock to a watchlist.
-
-### Buying + Trading Stocks
-- As a logged in user, I want to be able to buy or trade stocks.
-  - When I am on the `/stocks/ticker_symbol` page:
-    - I can buy or trade stocks.
-      - So that I can buy new or more stocks I like or trade stocks I no longer want in my portfolio.
-
-## Watchlist
-### Viewing Watchlist
-- As a logged in user, I want to be able to have a list of stocks I am watching.
+### Viewing Products
+- As a logged in user, I want to be able to view products.
+  - When I am on the `/products` page:
+    - I can look at a list of products in various categories such as toners, moisturizers, serums, etc.
+      - So that I can view which products are available to add to a routine.
+  - When I am on the `/products` page:
+    - I can toggle to the custom tab to view custom products.
+      - So I can look at customized products I have added to the products list 
+  - When I am on the `/products/product_name` page:
+    - I can look at a specific product.
+      - So that I can view information about the product and be able to add or remove it from my routines.
   - When I am on the `/` page:
-    - I can add stocks to a watchlist.
-      - So that I can view the performance of stocks that I want to watch.
+    - I can view the products I have added to my routines on the routines tab.
+      - So that I can check off which products I've used for that day.
+### Adding Products
+- As a logged in user, I want to be able to add products to my routine that are not in the available products list.
+  - When I am on the `/products` page:
+    - I would like to be able to click on a custom button to add a new product to my database.
+    - I would like to be able to enter product name, choose a layer step (cleansers, essences, exfoliants, serums, moisturizers, etc.), routine schedule, time of use, ingredients, and various other inputs.
+      - So that I can specify how the added product is to be used in my routine.
+    - I would like the product to be added to my routines when the product is submitted.
+### Deleting Products
+- As a logged in user, I want to be able to delete custom products.
+  - When I am on the `/products` page:
+    - I would like to be able to toggle to the custom products tab and click on a product to delete.
+      - So that the custom product is removed from the products list and routines
+### Updating Products
+- As a logged in user, I want to be able to update product settings.
+  - When I am on the `/products/product_name` page:
+    - I would like to be able to click on an edit button that shows an edit form for the product.
+      - So that I can update and personalize the product settings with new information like when I opened the product, the PAO (Period After Opening), and conflicting concerns.
 
-### Updating Watchlist
-- As a logged in user, I want to be able to remove stocks from my watchlist.
-   - When I am on the `/stocks/ticker_symbol` page:
-     - I can remove a stock.
-       - So that the watchlist no longer has the stock.
 
-## Stock Search
-- As a logged in user, I want to be able to search for stocks by company name or ticker symbol.
-  - When I am on any page:
-    - I can search for a stock.
-      - So that I can find a specific stock I want to view.
-
-## News Feed
-- As a logged in user, I want to be able to see a news feed.
+### Care Journal + Calendar
+### Viewing Calendar
+- As a logged in user, I want to be able to view a calendar that shows when I made entries.
   - When I am on the `/` page:
-    - I can view general news.
-  - When I am on the `/stocks/ticker_symbol` page:
-    - I can view company specific news. ---->
+    - I can toggle to the journal tab.
+      - So that I can see a calendar with my skincare log.
+## Adding Entries
+- As a logged in user, I want to be able to add an entry to my journal for the day selected.
+  - When I am on the `/` page:
+    - I want to be able to click on an add button that opens a window to an journal form
+      - So that I can keep track of my skin process for that given day.
+## Updating Entries
+- As a logged in user, I want to be able to add an entry to my journal for the day selected.
+  - When I am on the `/` page:
+    - I want to be able to click on an add button that opens a window to an journal form
+      - So that I can keep track of my skin process for that given day.
