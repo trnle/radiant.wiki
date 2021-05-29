@@ -95,7 +95,11 @@
 ### Deleting Entries
 - As a logged in user, I want to be able to delete an entry in my journal.
   - When I am on the `/` page:
-    - I want to be able to click on a delete button that opens a window to a journal form
-      - So that I can keep track of my skin process for that given day.
+    - I want to be able to click on a delete button on the calendar tab that opens a window to the journal form I want to delete.
+      - So that I can delete the specific journal entry.
 
 ## Search
+- As a logged in user, I want to be able to search for products by name.
+  - When I am on the `products` page:
+    - I can search for a product.
+      - So that I can find a specific product I want to view.
