@@ -1,4 +1,4 @@
-<img src="https://user-images.githubusercontent.com/58532396/120121068-0e430e80-c167-11eb-96d5-ff1eabe68a19.png" alt="Radiant database schema" width="60%">
+<img src="https://user-images.githubusercontent.com/58532396/120121252-f7e98280-c167-11eb-81c7-4210fc63c3fd.png" alt="Radiant database schema" width="60%">
 
 ### `Users`
 | column name     | data type | details               |
@@ -32,8 +32,7 @@
 | am_products | text      |                       |
 | pm_products | text      |                       |
 | user_id     | int       | not null              |
-| created_at  | timestamp | not null              |
-| updated_at  | timestamp | not null              |
+| created_at  | date      | not null              |
 * `user_id` references `Users` table
 
 ### `Routines`
