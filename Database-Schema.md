@@ -10,24 +10,6 @@
 | created_at      | timestamp | not null              |
 | updated_at      | timestamp | not null              |
 
-### `Routines`
-| column name  | data type | details               |
-|--------------|-----------|-----------------------|
-| id           | int       | not null, primary key |
-| routine_type | string    | not null              |
-| user_id      | int       | not null              |
-| created_at   | timestamp | not null              |
-| updated_at   | timestamp | not null              |
-
-### `RoutineProducts`
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| id          | int       | not null, primary key |
-| routine_id  | int       | not null              |
-| product_id  | int       | not null              |
-| created_at  | timestamp | not null              |
-| updated_at  | timestamp | not null              |
-
 ### `Products`
 | column name      | data type | details               |
 |------------------|-----------|-----------------------|
@@ -56,3 +38,25 @@
 | user_id     | int       | not null              |
 | created_at  | timestamp | not null              |
 | updated_at  | timestamp | not null              |
+* `user_id` references `Users` table
+
+### `Routines`
+| column name  | data type | details               |
+|--------------|-----------|-----------------------|
+| id           | int       | not null, primary key |
+| routine_type | string    | not null              |
+| user_id      | int       | not null              |
+| created_at   | timestamp | not null              |
+| updated_at   | timestamp | not null              |
+* `user_id` references `Users` table
+
+### `RoutineProducts`
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | int       | not null, primary key |
+| routine_id  | int       | not null              |
+| product_id  | int       | not null              |
+| created_at  | timestamp | not null              |
+| updated_at  | timestamp | not null              |
+* `routine_id` references `Routines` table
+* `product_id` references `Products` table
