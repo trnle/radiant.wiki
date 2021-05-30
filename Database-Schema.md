@@ -1,1 +1,1 @@
-<img src="https://user-images.githubusercontent.com/58532396/120116556-48ec7d00-c14e-11eb-9936-518b93cf998e.png" alt="Radiant database schema" width="60%">
+<img src="https://user-images.githubusercontent.com/58532396/120116708-0aa38d80-c14f-11eb-8518-d5c6b6b75eab.png" alt="Radiant database schema" width="60%">
