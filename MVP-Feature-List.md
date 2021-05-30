@@ -11,15 +11,14 @@ Radiant is a skincare routine application where users can add products to their 
 ## 2. Hosting on Heroku
 
 ## 3. Products
-* Logged in users can add and remove products to their routine.
-* Logged in users can manually input their own products onto their account.
-* When products are added to a routine, users can choose how often the product will be used, what skincare step it's part of, and other various inputs.
+* Logged in users can view a list of products to add to their routine(s).
+* Logged in users can manually input their own products onto their account to be added to a routine(s).
+* Logged in users can delete custom products they added to their account.
 
 ## 4. Routine
 * Logged in users can add products to a day and/or night routine.
-* Logged in users can create, edit, delete other personalized routines aside from the day and night default routines. ?? maybe not
-* When users select products to use in the same routine where ingredients are conflicting/should not be used together, the user will be notified of precautions.
-* Logged in users can check off products they've used in their routines
+* Logged in users can check off products they've used in their routines and submit the routine for completion.
+<!--- * When users select products to use in the same routine where ingredients are conflicting/should not be used together, the user will be notified of precautions. --->
 
 ## 5. Care Journal/Calendar
 * Logged in users can journal each day to keep track of their skin condition and progress.
@@ -31,3 +30,5 @@ Radiant is a skincare routine application where users can add products to their 
 
 ## 7. Stretch Goals
 * User interaction/news feed on new skincare products
+* Have notifications for conflicting ingredients used in the same routine.
+* Implement calendar view of journal entries
