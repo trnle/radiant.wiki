@@ -1,1 +1,1 @@
-![Radiant](https://user-images.githubusercontent.com/58532396/120113273-52bab400-c13f-11eb-9aab-1ef06c0803b1.png)
+<img src="https://user-images.githubusercontent.com/58532396/120113273-52bab400-c13f-11eb-9aab-1ef06c0803b1.png" alt="Radiant database schema" width="60%">
