@@ -88,12 +88,12 @@
       - So that I can keep track of my skin process for that given day.
 ### Updating Entries
 - As a logged in user, I want to be able to edit a journal entry.
-  - When I am on the `/journals` page:
-    - I want to be able to click on an edit button that navigates to the specific journal entry form of `/journals/date/edit`
+  - When I am on the `/journal` page:
+    - I want to be able to click on an edit button that navigates to the specific journal entry form of `/journal/date/edit`
       - So that I can edit the entry for that given day.
 ### Deleting Entries
 - As a logged in user, I want to be able to delete an entry in my journal.
-  - When I am on the `/journals/date` page:
+  - When I am on the `/journal/date` page:
     - I want to be able to click on a delete button to remove the entry.
       - So that the specific journal entry is removed from my care journal.
 
