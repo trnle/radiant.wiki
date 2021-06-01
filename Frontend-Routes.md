@@ -19,10 +19,10 @@ This page displays a sign up form.
 
 ## `/journal`
 This page displays the user's care journal with all the user's routine entries that can be created, edited, or deleted.
-* `GET /users/:id/journal`
-* `POST /users/:id/journal`
-* `POST /users/:id/journal/edit`
-* `POST /users/:id/journal/delete`
+* `GET /journal`
+* `POST /journal`
+* `POST /journal/edit`
+* `POST /journal/delete`
 
 ## `/products`
 This page displays a specific product that can be edited or deleted if custom made.
