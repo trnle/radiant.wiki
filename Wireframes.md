@@ -4,5 +4,4 @@
 <img src="https://user-images.githubusercontent.com/58532396/120367708-d0fd8e80-c2d6-11eb-971e-243ad7808311.png" alt="Create new product" width="90%">
 <img src="https://user-images.githubusercontent.com/58532396/120367636-bb886480-c2d6-11eb-8d25-35bf1d6e3752.png" alt="Specific product page" width="90%">
 <img src="https://user-images.githubusercontent.com/58532396/120367688-c93dea00-c2d6-11eb-86c5-00be245901f2.png" alt="Care journal entry" width="90%">
-<img src="https://user-images.githubusercontent.com/58532396/120367708-d0fd8e80-c2d6-11eb-971e-243ad7808311.png" alt="Add new product" width="90%">
 
