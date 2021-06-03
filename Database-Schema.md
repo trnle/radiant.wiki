@@ -1,5 +1,4 @@
-<img src="https://user-images.githubusercontent.com/58532396/120420682-6f670f80-c32a-11eb-992c-507be503c75a.png" alt="Radiant database schema" width="70%">
-<!---https://user-images.githubusercontent.com/58532396/120259138-fe0b5c00-c258-11eb-8db4-04fb677b7949.png--->
+<img src="https://user-images.githubusercontent.com/58532396/120575963-9e8f8680-c3e7-11eb-8078-e6815c1199d1.png" alt="Radiant database schema" width="70%">
 
 
 ### `Users`
@@ -16,11 +15,12 @@
 | id               | int       | not null, primary key |
 | product_name     | string    | not null              |
 | brand_name       | string    | not null              |
-| skincare_step    | string    |                       |
+| skincare_step    | string    | not null              |
 | target           | string    |                       |
 | am_use           | boolean   | not null              |
 | pm_use           | boolean   | not null              |
 | description      | text      | not null              |
+| directions       | text      |                       |
 | ingredients      | text      |                       |
 | img_url          | string    |                       |
 | user_id          | int       | not null              |
