@@ -26,9 +26,9 @@ This page displays the user's care journal with all the user's routine entries t
 
 ## `/products`
 This page displays a specific product that can be edited or deleted if custom made.
-* `GET /products/product_name`
-* `POST /products/product_name/edit`
-* `POST /products/product_name/delete`
+* `GET /products/:id`
+* `POST /products/:id/edit`
+* `POST /products/:id/delete`
 
 ## `/routines`
 This page displays a routine where the user can check off which products they have used that day.
