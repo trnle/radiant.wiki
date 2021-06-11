@@ -15,14 +15,14 @@ This web app uses the following API routes to dynamically update the page to cre
 
 ## Entries
 * A logged in user may view, add, edit, or delete a journal entry.
-   * `GET /api/entries/date`
+   * `GET /api/entries/id`
    * `POST /api/entries`
-   * `PUT /api/entries/date`
-   * `DELETE /api/entries/date`
+   * `PUT /api/entries/id`
+   * `DELETE /api/entries/id`
 
 ## Products
 * A logged in user may view and add products to their routines and they can also edit or delete a custom product.
    * `GET /api/products`
    * `POST /api/products`
-   * `PUT /api/products/product_name`
-   * `DELETE /api/products/product_name`
+   * `PUT /api/products/id`
+   * `DELETE /api/products/id`
