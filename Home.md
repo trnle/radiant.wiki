@@ -1,7 +1,5 @@
 Welcome to the Radiant wiki!
 
-[Description].
-
 ## [MVP Feature List](https://github.com/trnle/radiant/wiki/MVP-Feature-List)
 List of features needed for the minimum viable product, MVP
 
